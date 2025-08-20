@@ -1,0 +1,9 @@
+# Ignorar variáveis sensíveis
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Outros arquivos temporários
+*.log
